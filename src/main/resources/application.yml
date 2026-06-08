@@ -1,0 +1,8 @@
+spring:
+  application: 
+    name: jeon-mes
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://211.57.66.84:40910/jeon_mes?useSSL=false&serverTimezone=Asia/Seoul&allowPublicKeyRetrieval=true
+    username: root
+    password: wjsdudwo
